@@ -1,0 +1,811 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>姬藏阁_东方雅物收藏空间_姬藏阁官网</title>
+<meta name="description" content="姬藏阁是专注东方雅物收藏与生活美学的品牌官网，汇集器物藏品、手作雅集与藏家故事，提供藏品鉴赏、空间陈列与会员服务。">
+<meta name="keywords" content="姬藏阁,东方雅物,器物收藏,生活美学,雅集空间">
+<meta name="theme-color" content="#1f3b52">
+<link rel="canonical" href="https://www.jizangge.example/">
+<style>
+:root{
+  --ink:#1f3b52;
+  --ink-deep:#132838;
+  --jade:#2f7d6f;
+  --jade-light:#d8ece6;
+  --gold:#b8894a;
+  --gold-soft:#f1e4d2;
+  --paper:#f6f4ef;
+  --paper-2:#ece9e1;
+  --text:#25333d;
+  --muted:#5d6f7a;
+  --white:#ffffff;
+  --line:rgba(31,59,82,.14);
+  --shadow:0 14px 34px rgba(19,40,56,.12);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Noto Serif SC","Songti SC","STSong",Georgia,"Microsoft YaHei",sans-serif;
+  color:var(--text);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(246,244,239,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-size:1.42rem;font-weight:700;letter-spacing:.12em;color:var(--ink)}
+.logo-mark{
+  width:38px;height:38px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--jade),var(--ink));
+  display:grid;place-items:center;color:#fdf6e6;font-size:.85rem;font-weight:700;letter-spacing:0;
+}
+.nav-links{display:flex;align-items:center;gap:1.35rem;font-size:.95rem}
+.nav-links a{color:var(--muted);padding:.3rem 0;border-bottom:2px solid transparent;transition:color .25s,border-color .25s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--ink);border-color:var(--gold);outline:none}
+.nav-cta{
+  background:var(--ink);color:#fff !important;padding:.5rem 1.1rem !important;
+  border-radius:999px;border-bottom:none !important;transition:background .25s,transform .25s;
+}
+.nav-cta:hover{background:var(--jade);transform:translateY(-1px)}
+.menu-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;font-size:1.1rem;color:var(--ink);cursor:pointer;
+}
+.menu-toggle:focus-visible{outline:2px solid var(--jade);outline-offset:2px}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;
+  padding:clamp(3rem,7vw,6rem) 0 clamp(3rem,6vw,5rem);
+  background:
+    radial-gradient(ellipse at 8% 12%,rgba(47,125,111,.18),transparent 55%),
+    radial-gradient(ellipse at 92% 80%,rgba(184,137,74,.16),transparent 55%),
+    linear-gradient(160deg,#f6f4ef 0%,#eef3f1 100%);
+  overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.hero-tag{
+  display:inline-block;font-size:.82rem;letter-spacing:.22em;color:var(--jade);
+  border:1px solid rgba(47,125,111,.35);border-radius:999px;padding:.25rem .9rem;margin-bottom:1.1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3.1rem);
+  line-height:1.32;color:var(--ink-deep);letter-spacing:.02em;font-weight:700;
+}
+.hero h1 em{font-style:normal;color:var(--jade);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:8px;background:rgba(184,137,74,.24);z-index:-1}
+.hero p.lead{margin-top:1.2rem;color:var(--muted);font-size:1.04rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:1.9rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.75rem 1.6rem;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .25s,background .25s,color .25s,box-shadow .25s;
+}
+.btn-primary{background:var(--ink);color:#fff;box-shadow:0 8px 20px rgba(19,40,56,.2)}
+.btn-primary:hover{background:var(--jade);transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:calc(var(--radius) + 6px);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-10px;background:#fff;border-radius:14px;
+  box-shadow:var(--shadow);padding:.8rem 1.15rem;font-size:.85rem;color:var(--muted);line-height:1.5;
+}
+.hero-badge strong{display:block;color:var(--ink);font-size:1.35rem;letter-spacing:.04em}
+
+/* ===== Stats ===== */
+.stats{border-block:1px solid var(--line);background:var(--white)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.9rem 0;text-align:center}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--jade);letter-spacing:.03em}
+.stat span{font-size:.86rem;color:var(--muted);letter-spacing:.08em}
+
+/* ===== Sections ===== */
+.section{padding:clamp(3rem,6vw,5rem) 0}
+.section-head{max-width:56ch;margin-bottom:2.4rem}
+.section-head .kicker{font-size:.8rem;letter-spacing:.28em;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:.6rem}
+.section-head h2{font-size:clamp(1.5rem,3.2vw,2.2rem);color:var(--ink-deep);line-height:1.4;letter-spacing:.02em}
+.section-head p{margin-top:.8rem;color:var(--muted)}
+
+/* Collection cards */
+.collection-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--white);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(184,137,74,.45)}
+.card figure{position:relative;overflow:hidden}
+.card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.05)}
+.card-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-tag{font-size:.75rem;letter-spacing:.14em;color:var(--jade);background:var(--jade-light);border-radius:999px;padding:.12rem .65rem;align-self:flex-start}
+.card h3{font-size:1.14rem;color:var(--ink-deep);letter-spacing:.01em}
+.card p{font-size:.9rem;color:var(--muted);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.7rem;margin-top:.3rem}
+.like-btn,.fav-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.25rem .7rem;
+  font-size:.8rem;color:var(--muted);cursor:pointer;transition:all .25s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--jade);color:var(--jade)}
+.like-btn.active{background:var(--jade-light);border-color:var(--jade);color:var(--jade)}
+.fav-btn.active{background:var(--gold-soft);border-color:var(--gold);color:#8a6323}
+.like-btn:focus-visible,.fav-btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.8rem}
+.filter-btn{
+  border:1px solid var(--line);background:transparent;border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.88rem;color:var(--muted);cursor:pointer;transition:all .25s;
+}
+.filter-btn:hover{border-color:var(--jade);color:var(--jade)}
+.filter-btn.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.filter-btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.search-row{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-input{
+  flex:1 1 240px;padding:.7rem 1.05rem;border:1px solid var(--line);border-radius:999px;
+  background:var(--white);font-family:inherit;font-size:.92rem;color:var(--text);
+}
+.search-input:focus{outline:2px solid var(--jade);outline-offset:1px;border-color:transparent}
+.result-hint{font-size:.84rem;color:var(--muted);min-height:1.4em}
+
+/* Story split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.8rem,4.5vw,3.6rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.split h2{font-size:clamp(1.5rem,3.2vw,2.1rem);color:var(--ink-deep);line-height:1.4;margin-bottom:1rem}
+.split p{color:var(--muted);margin-bottom:.9rem}
+.check-list li{display:flex;gap:.6rem;align-items:flex-start;margin-bottom:.55rem;color:var(--text);font-size:.95rem}
+.check-list li::before{content:"◆";color:var(--gold);font-size:.7rem;line-height:2.2}
+
+/* Journal */
+.journal-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.journal-item{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.5rem;transition:transform .3s,box-shadow .3s;
+}
+.journal-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.journal-item time{font-size:.78rem;letter-spacing:.16em;color:var(--gold)}
+.journal-item h3{font-size:1.08rem;margin:.45rem 0 .5rem;color:var(--ink-deep)}
+.journal-item p{font-size:.9rem;color:var(--muted)}
+.read-more{
+  display:inline-block;margin-top:.75rem;font-size:.85rem;color:var(--jade);
+  border-bottom:1px solid transparent;transition:border-color .25s;
+}
+.read-more:hover{border-color:var(--jade)}
+
+/* FAQ */
+.faq-list{max-width:820px;margin-inline:auto}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.15rem .2rem;
+  font-family:inherit;font-size:1rem;font-weight:600;color:var(--ink-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;
+}
+.faq-q:hover{color:var(--jade)}
+.faq-q:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.faq-q .icon{transition:transform .3s;color:var(--gold);font-size:1.1rem;flex:none}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 .2rem 1.15rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--ink-deep),var(--ink) 55%,var(--jade));
+  color:#eef4f2;border-radius:calc(var(--radius) + 6px);
+  padding:clamp(2rem,5vw,3.4rem);display:grid;grid-template-columns:1.4fr 1fr;
+  gap:2rem;align-items:center;box-shadow:var(--shadow);
+}
+.cta-band h2{font-size:clamp(1.4rem,3vw,2rem);color:#fff;line-height:1.45;margin-bottom:.7rem}
+.cta-band p{color:rgba(238,244,242,.8);font-size:.95rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:flex-end}
+.btn-light{background:#fff;color:var(--ink);}
+.btn-light:hover{background:var(--gold-soft);transform:translateY(-2px)}
+.btn-outline-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-outline-light:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+
+/* Footer */
+.site-footer{background:var(--ink-deep);color:rgba(238,244,242,.78);padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem}
+.footer-brand .logo{color:#fff;margin-bottom:.9rem}
+.footer-brand p{font-size:.88rem;line-height:1.9;max-width:30ch}
+.footer-col h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;letter-spacing:.08em}
+.footer-col li{margin-bottom:.5rem;font-size:.88rem}
+.footer-col a{transition:color .25s}
+.footer-col a:hover{color:var(--gold)}
+.copy-bar{border-top:1px solid rgba(255,255,255,.12);margin-top:2.4rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:rgba(238,244,242,.55)}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:200;
+  box-shadow:var(--shadow);max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(19,40,56,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:150;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--paper);border-radius:var(--radius);max-width:460px;width:100%;
+  padding:1.8rem 1.7rem;box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;
+  animation:pop .3s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.modal h3{color:var(--ink-deep);margin-bottom:.6rem;font-size:1.15rem}
+.modal p{font-size:.9rem;color:var(--muted);margin-bottom:1.1rem}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;background:none;border:none;font-size:1.3rem;
+  color:var(--muted);cursor:pointer;width:36px;height:36px;border-radius:50%;transition:background .25s;
+}
+.modal-close:hover{background:var(--paper-2)}
+.modal input,.modal textarea{
+  width:100%;font-family:inherit;font-size:.9rem;padding:.65rem .9rem;border:1px solid var(--line);
+  border-radius:10px;margin-bottom:.8rem;background:#fff;color:var(--text);
+}
+.modal input:focus,.modal textarea:focus{outline:2px solid var(--jade);outline-offset:1px;border-color:transparent}
+.modal .btn{width:100%;justify-content:center}
+
+/* Back to top */
+.back-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--ink);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:90;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--jade);transform:translateY(-3px)}
+.back-top:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* Reveal animation */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.4rem}
+  .hero-figure{max-width:620px}
+  .collection-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:var(--paper);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem 5vw 1rem;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.85rem 0;border-bottom:1px solid var(--line)}
+  .nav-cta{text-align:center;margin-top:.6rem;border-bottom:none !important}
+  .menu-toggle{display:block}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  .collection-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .journal-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-badge{left:8px;bottom:-12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="姬藏阁 首页">
+      <span class="logo-mark" aria-hidden="true">姬</span>姬藏阁
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#collection">珍藏系列</a></li>
+        <li><a href="#philosophy">藏阁理念</a></li>
+        <li><a href="#journal">藏事志</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact" class="nav-cta">预约到访</a></li>
+      </ul>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">东方雅物 · 藏于日常</span>
+        <h1 id="heroTitle">姬藏阁，为每一件<em>东方雅物</em>寻一处安放之所</h1>
+        <p class="lead">姬藏阁是一间以器物收藏与生活美学为核心的东方雅物空间。我们走入窑口与工坊，甄选茶器、文房、织绣与香事，为藏家建立可触摸、可追溯、可传承的收藏脉络。</p>
+        <div class="hero-actions">
+          <a href="#collection" class="btn btn-primary">浏览本期珍藏</a>
+          <a href="#contact" class="btn btn-ghost">预约藏阁到访</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=1000&q=70" alt="姬藏阁陈列室中的青瓷茶器与木质藏架" loading="eager" width="1000" height="750">
+        <figcaption class="hero-badge"><strong>12 年</strong>器物甄选与空间陈列经验</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats" aria-label="姬藏阁数据概览">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>860+</b><span>在册藏品</span></div>
+      <div class="stat"><b>46</b><span>合作窑口与工坊</span></div>
+      <div class="stat"><b>132</b><span>场雅集与鉴赏会</span></div>
+      <div class="stat"><b>9.6</b><span>藏家满意度评分</span></div>
+    </div>
+  </section>
+
+  <!-- Collection -->
+  <section class="section" id="collection" aria-labelledby="collectionTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Collection</span>
+        <h2 id="collectionTitle">本期珍藏：从窑火到案头的雅物清单</h2>
+        <p>姬藏阁每季从合作窑口与手作工坊中甄选一批器物，依照材质、工艺与日用场景分组呈现，藏家可按门类筛选，也可直接检索心中所好。</p>
+      </div>
+
+      <div class="search-row reveal">
+        <label class="sr-only" for="collectionSearch">搜索姬藏阁藏品</label>
+        <input class="search-input" type="search" id="collectionSearch" placeholder="搜索藏品名称、材质或工艺，如「青瓷」「香器」" autocomplete="off">
+        <span class="result-hint" id="resultHint" aria-live="polite"></span>
+      </div>
+
+      <div class="filter-bar reveal" role="group" aria-label="藏品门类筛选">
+        <button class="filter-btn active" data-filter="all">全部珍藏</button>
+        <button class="filter-btn" data-filter="tea">茶器</button>
+        <button class="filter-btn" data-filter="study">文房</button>
+        <button class="filter-btn" data-filter="textile">织绣</button>
+        <button class="filter-btn" data-filter="incense">香事</button>
+      </div>
+
+      <div class="collection-grid" id="collectionGrid">
+        <article class="card reveal" data-cat="tea" data-name="月白釉盖碗 茶器 青瓷">
+          <figure><img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=800&q=65" alt="姬藏阁月白釉盖碗茶器，釉面温润如月" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="card-tag">茶器</span>
+            <h3>月白釉盖碗</h3>
+            <p>取自南方窑口的月白釉，胎薄而匀，注水时茶汤色泽清晰可辨，适合日常冲泡与小型茶席。</p>
+            <div class="card-meta">
+              <span>编号 JZG-T-014</span>
+              <button class="like-btn" data-likes="86" aria-pressed="false">♡ <span>86</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="tea" data-name="影青刻花公道杯 茶器 影青">
+          <figure><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=65" alt="姬藏阁影青刻花公道杯，杯壁刻有缠枝纹样" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="card-tag">茶器</span>
+            <h3>影青刻花公道杯</h3>
+            <p>杯壁以浅刻缠枝纹勾勒，影青釉在光下透出淡淡青意，是姬藏阁茶席组合中的常用主器。</p>
+            <div class="card-meta">
+              <span>编号 JZG-T-022</span>
+              <button class="like-btn" data-likes="64" aria-pressed="false">♡ <span>64</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="study" data-name="竹节笔架 文房 竹木">
+          <figure><img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=800&q=65" alt="姬藏阁文房竹节笔架，置于书案之上" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="card-tag">文房</span>
+            <h3>竹节笔架</h3>
+            <p>取老竹一节随形雕作，保留竹青与节痕，既可搁笔，也可作为书案上的小型陈设。</p>
+            <div class="card-meta">
+              <span>编号 JZG-S-008</span>
+              <button class="like-btn" data-likes="41" aria-pressed="false">♡ <span>41</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="study" data-name="端石小砚 文房 砚台">
+          <figure><img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=65" alt="姬藏阁端石小砚，砚堂平整，旁置毛笔" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="card-tag">文房</span>
+            <h3>端石小砚</h3>
+            <p>石质细密，砚堂开阔，适合日常小楷与抄经。姬藏阁为每方砚配以木匣与养护说明。</p>
+            <div class="card-meta">
+              <span>编号 JZG-S-015</span>
+              <button class="like-btn" data-likes="55" aria-pressed="false">♡ <span>55</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="textile" data-name="缂丝团扇 织绣 团扇">
+          <figure><img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=800&q=65" alt="姬藏阁织绣缂丝团扇，扇面纹样细腻" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="card-tag">织绣</span>
+            <h3>缂丝团扇</h3>
+            <p>以缂丝工艺织出折枝花鸟，扇柄选用湘妃竹，轻盈而不失分寸，是姬藏阁夏季常设藏品。</p>
+            <div class="card-meta">
+              <span>编号 JZG-X-006</span>
+              <button class="like-btn" data-likes="73" aria-pressed="false">♡ <span>73</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="incense" data-name="博山香炉 香事 铜器">
+          <figure><img src="https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=800&q=65" alt="姬藏阁博山香炉，炉盖山形镂空，香烟袅袅" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="card-tag">香事</span>
+            <h3>博山香炉</h3>
+            <p>炉盖作山峦起伏之形，烟气自孔洞缓缓溢出，配以姬藏阁自调沉香，适合书房静坐时使用。</p>
+            <div class="card-meta">
+              <span>编号 JZG-I-011</span>
+              <button class="like-btn" data-likes="92" aria-pressed="false">♡ <span>92</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Philosophy -->
+  <section class="section" id="philosophy" aria-labelledby="philosophyTitle" style="background:var(--white);border-block:1px solid var(--line)">
+    <div class="wrap split">
+      <figure class="reveal">
+        <img src="https://images.unsplash.com/photo-1493552152660-f915ab47ae9d?auto=format&fit=crop&w=900&q=70" alt="姬藏阁藏阁内的木质藏架与自然光线" loading="lazy" width="900" height="720">
+      </figure>
+      <div class="reveal">
+        <span class="kicker" style="font-size:.8rem;letter-spacing:.28em;color:var(--gold)">Philosophy</span>
+        <h2 id="philosophyTitle">藏阁理念：让雅物回到生活本身</h2>
+        <p>姬藏阁相信，收藏不是把器物锁进柜子，而是让它在日常使用中继续生长。我们坚持以「可用、可赏、可传」三条标准甄选藏品，拒绝只为陈列而存在的器物。</p>
+        <p>从窑口走访到藏家回访，姬藏阁为每件藏品建立完整档案，记录出处、工艺与养护要点。藏家拿到的不仅是一件器物，更是一段可以持续阅读的来历。</p>
+        <ul class="check-list">
+          <li>每件藏品附有出处档案与工艺说明</li>
+          <li>提供器物养护、修复与代管服务</li>
+          <li>定期举办藏家雅集与鉴赏课程</li>
+          <li>支持藏品流转与收藏脉络整理</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journal -->
+  <section class="section" id="journal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Journal</span>
+        <h2 id="journalTitle">藏事志：来自姬藏阁的观察与记录</h2>
+        <p>窑口见闻、藏家故事、养护心得与展陈笔记，构成姬藏阁持续更新的藏事志。我们相信，器物的价值在讲述中被再次点亮。</p>
+      </div>
+      <div class="journal-grid">
+        <article class="journal-item reveal">
+          <time datetime="2026-11-18">2026 · 11 · 18</time>
+          <h3>一场关于月白釉的走访：从釉料到出窑</h3>
+          <p>姬藏阁团队在南方的窑口停留了四天，记录月白釉在还原气氛中的变化。釉色的深浅并不只取决于配方，窑位、温差与出窑时机同样关键。这批盖碗最终留下了三十余件成品。</p>
+          <a class="read-more" href="#journal" data-toast="藏事志全文将在下期开放阅读">阅读全文 →</a>
+        </article>
+        <article class="journal-item reveal">
+          <time datetime="2026-10-30">2026 · 10 · 30</time>
+          <h3>文房三件套的搭配逻辑：笔架、砚台与水盂</h3>
+          <p>不少藏家初次布置书案时容易堆叠器物。姬藏阁建议以「一主二辅」为原则，先定砚台，再选笔架与水盂。材质不必统一，但色调与尺度应当互相照应，书案才不会显得拥挤。</p>
+          <a class="read-more" href="#journal" data-toast="藏事志全文将在下期开放阅读">阅读全文 →</a>
+        </article>
+        <article class="journal-item reveal">
+          <time datetime="2026-10-12">2026 · 10 · 12</time>
+          <h3>香炉养护的五个细节，决定烟气是否顺畅</h3>
+          <p>铜质香炉在使用一段时间后，炉盖孔洞容易被积灰堵塞。姬藏阁建议每次使用后用软毛刷轻扫，并避免用水直接冲洗。长期不用的香炉可放置少量干燥香炭，保持炉内干爽。</p>
+          <a class="read-more" href="#journal" data-toast="藏事志全文将在下期开放阅读">阅读全文 →</a>
+        </article>
+        <article class="journal-item reveal">
+          <time datetime="2026-09-26">2026 · 09 · 26</time>
+          <h3>藏家访谈：把织绣挂进日常墙面</h3>
+          <p>藏家林女士将姬藏阁的缂丝团扇装框悬挂于书房墙面，与旧木书架相映。她认为织绣作品并不脆弱，只要避开直射光与潮湿，就能成为空间中安静的视觉中心。</p>
+          <a class="read-more" href="#journal" data-toast="藏事志全文将在下期开放阅读">阅读全文 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle" style="background:var(--white);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head reveal" style="margin-inline:auto;text-align:center">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于姬藏阁的常见问答</h2>
+        <p style="margin-inline:auto">初次接触姬藏阁的藏家，最常问到的几个问题都在这里。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">姬藏阁的藏品如何保证来源可追溯？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>姬藏阁与固定合作窑口及工坊保持长期往来，每件藏品入库时登记作者、批次、工艺与入库时间，并配有编号档案。藏家可在到访时查阅相关记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否可以在线直接购买藏品？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>姬藏阁采用预约制呈现方式。藏家可先在线浏览本期珍藏，再预约到访或线上视频看器。确认后由藏阁安排交付与售后说明，避免冲动选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">藏品出现磕碰或釉面损伤可以修复吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。姬藏阁提供器物养护与修复对接服务，由合作修复师评估后给出方案。部分修复会保留痕迹，我们会在修复前与藏家充分沟通预期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">雅集与鉴赏课程如何报名？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>姬藏阁每月安排一至两场雅集，主题涵盖茶器使用、文房布置与香事入门。藏家可通过预约到访表单留下联系方式，藏阁会提前发送场次通知。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">外地藏家如何参与姬藏阁的收藏计划？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>外地藏家可选择视频看器与邮寄交付，姬藏阁会提供多角度影像与细节说明。对于高价值藏品，建议先安排一次线上沟通，再决定是否到访。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h2 id="contactTitle">预约一次姬藏阁到访，和器物面对面</h2>
+          <p>藏阁每周二至周日开放预约，提供一对一藏品讲解与空间陈列建议。留下联系方式，我们会在一日内与你确认时间。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-light" id="openBooking">填写预约信息</button>
+          <button class="btn btn-outline-light" data-copy aria-label="复制姬藏阁官网链接">复制官网链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="logo"><span class="logo-mark" aria-hidden="true">姬</span>姬藏阁</a>
+        <p>姬藏阁，专注东方雅物收藏与生活美学的品牌空间。以器物为线索，记录工艺、藏家与日常之间的长久关系。</p>
+      </div>
+      <div class="footer-col">
+        <h4>浏览</h4>
+        <ul>
+          <li><a href="#collection">本期珍藏</a></li>
+          <li><a href="#philosophy">藏阁理念</a></li>
+          <li><a href="#journal">藏事志</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>服务</h4>
+        <ul>
+          <li><a href="#contact">预约到访</a></li>
+          <li><a href="#contact">藏品养护</a></li>
+          <li><a href="#contact">雅集报名</a></li>
+          <li><a href="#contact">藏家计划</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>联系</h4>
+        <ul>
+          <li>开放时间：周二至周日 10:00–18:00</li>
+          <li>预约邮箱：visit@jizangge.example</li>
+          <li>藏阁地址：城中区青岚街 27 号</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy-bar">
+      <span>© 2026 姬藏阁 版权所有</span>
+      <span>东方雅物 · 器物收藏 · 生活美学</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
+  <div class="modal">
+    <button class="modal-close" id="closeBooking" aria-label="关闭预约弹窗">×</button>
+    <h3 id="bookingTitle">预约姬藏阁到访</h3>
+    <p>填写基本信息，藏阁会在一日内与你确认到访时间与讲解安排。</p>
+    <label class="sr-only" for="bkName">你的称呼</label>
+    <input type="text" id="bkName" placeholder="你的称呼" autocomplete="name">
+    <label class="sr-only" for="bkPhone">联系方式</label>
+    <input type="tel" id="bkPhone" placeholder="手机或邮箱" autocomplete="tel">
+    <label class="sr-only" for="bkNote">想看的藏品或需求</label>
+    <textarea id="bkNote" rows="3" placeholder="想看的藏品或需求（选填）"></textarea>
+    <button class="btn btn-primary" id="submitBooking">提交预约</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"姬藏阁",
+  "alternateName":"Jizangge",
+  "description":"姬藏阁是专注东方雅物收藏与生活美学的品牌空间，提供器物甄选、藏品鉴赏、空间陈列与藏家雅集服务。",
+  "url":"https://www.jizangge.example/",
+  "foundingDate":"2014",
+  "address":{"@type":"PostalAddress","addressLocality":"城中区","streetAddress":"青岚街 27 号"},
+  "sameAs":["https://www.jizangge.example/journal"]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // Mobile nav
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '×' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  // Like buttons
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.likes, 10);
+      var numSpan = btn.querySelector('span');
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      numSpan.textContent = active ? base + 1 : base;
+      btn.firstChild.textContent = active ? '♥ ' : '♡ ';
+      showToast(active ? '已收藏这件藏品的喜欢' : '已取消喜欢');
+    });
+  });
+
+  // Filter + search
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#collectionGrid .card'));
+  var searchInput = document.getElementById('collectionSearch');
+  var resultHint = document.getElementById('resultHint');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catMatch = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var text = (card.dataset.name + ' ' + card.textContent).toLowerCase();
+      var qMatch = !q || text.indexOf(q) !== -1;
+      var ok = catMatch && qMatch;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resultHint.textContent = shown === 0 ? '没有找到匹配的藏品，试试其他关键词。' : '当前展示 ' + shown + ' 件藏品';
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeFilter = btn.dataset.filter;
+      applyFilters();
+    });
+  });
+  searchInput.addEventListener('input', applyFilters);
+  applyFilters();
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // Journal read-more toast
+  document.querySelectorAll('[data-toast]').forEach(function(el){
+    el.addEventListener('click', function(e){
+      e.preventDefault();
+      showToast(el.dataset.toast);
+    });
+  });
+
+  // Copy link
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('官网链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  // Booking modal
+  var modal = document.getElementById('bookingModal');
+  var openBtn = document.getElementById('openBooking');
+  var closeBtn = document.getElementById('closeBooking');
+  var submitBtn = document.getElementById('submitBooking');
+  function openModal(){
+    modal.classList.add('show');
+    document.getElementById('bkName').focus();
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('show')) closeModal(); });
+  submitBtn.addEventListener('click', function(){
+    var name = document.getElementById('bkName').value.trim();
+    var contact = document.getElementById('bkPhone').value.trim();
+    if(!name || !contact){
+      showToast('请填写称呼与联系方式');
+      return;
+    }
+    closeModal();
+    showToast('预约已提交，姬藏阁将在一日内与你联系');
+    document.getElementById('bkName').value = '';
+    document.getElementById('bkPhone').value = '';
+    document.getElementById('bkNote').value = '';
+  });
+
+  // Back to top
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // Reveal on scroll
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
